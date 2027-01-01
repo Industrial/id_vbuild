@@ -22,7 +22,7 @@ id_effect = "=0.13.0"
 id_effect_cli = "=0.13.0"
 # The `.drv` parser (output paths, requiredSystemFeatures). default.nix roots
 # its source at rust/tools so the path resolves.
-nix-store-core = { package = "id_vstore", version = "=0.1.0" }
+nix-store-core = { package = "id_vstore", version = "=0.3.0" }
 # A machines entry's host key is base64 (`base64-ssh-public-host-key`).
 base64 = "0.22"
 # Child processes (ssh probes, nix copy, the remote build) as futures that
